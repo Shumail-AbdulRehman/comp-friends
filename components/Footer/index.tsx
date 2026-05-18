@@ -52,7 +52,7 @@ const Footer = () => {
                   href="/contact"
                   className="site-heading text-itemtitle font-medium leading-tight"
                 >
-                  devyara.contact@gmail.com
+                  devyarasolutions@gmail.com
                 </Link>
               </motion.div>
 
