@@ -34,11 +34,12 @@ const Header = () => {
       <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between px-6 md:px-12">
         <Link href="/" className="flex items-center">
           <Image
-            src="/images/logo/new-logo.png"
+            src="/images/logo/new-logo.webp"
             alt="DEVYARA Technologies logo"
             width={1409}
             height={444}
             priority
+            sizes="172px"
             className="h-12 w-auto max-w-[172px] object-contain mix-blend-screen [filter:invert(1)_hue-rotate(180deg)_saturate(1.25)_brightness(1.08)]"
           />
         </Link>
