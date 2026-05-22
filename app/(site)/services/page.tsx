@@ -138,11 +138,12 @@ export default function ServicesPage() {
 
           <div className="redesign-tall-image motion-enter-scale motion-enter-delay-2">
             <Image
-              src="/images/site/services-stack.png"
+              src="/images/site/services-stack.webp"
               alt="Layered DEVYARA services visual"
               className="motion-image object-cover"
               fill
               priority
+              sizes="(min-width: 1024px) 42vw, 100vw"
             />
             <div className="absolute inset-0 bg-linear-to-t from-[#060b18]/60 via-transparent to-[#060b18]/8" />
           </div>

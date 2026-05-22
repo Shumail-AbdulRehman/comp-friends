@@ -177,7 +177,7 @@ export default function Home() {
       <section className="redesign-hero-bg relative overflow-hidden px-4 pb-28 pt-35 md:px-8 lg:pb-32 lg:pt-45 2xl:px-0">
         <div className="relative z-10 mx-auto grid max-w-c-1390 gap-16 lg:grid-cols-2 lg:items-center">
           <div>
-            <h1 className="redesign-display motion-enter motion-enter-delay-1 mb-8 text-[52px] md:text-7xl xl:text-[92px]">
+            <h1 className="redesign-display motion-enter motion-enter-delay-1 mb-8 max-w-full text-[clamp(2.35rem,11.6vw,3.25rem)] md:text-7xl xl:text-[92px]">
               DEVYARA
               <br />
               Technologies
@@ -219,11 +219,12 @@ export default function Home() {
 
           <div className="redesign-hero-visual motion-enter-scale motion-enter-delay-3 hidden lg:block">
             <Image
-              src="/images/site/home-hero-premium.png"
+              src="/images/site/home-hero-premium.webp"
               alt="Premium dark technology environment with blue digital light"
               className="motion-image object-cover"
               fill
               priority
+              sizes="(min-width: 1024px) 42vw, 0vw"
             />
             <div className="absolute inset-0 bg-linear-to-tr from-[#060b18]/52 via-[#0a1128]/14 to-transparent" />
           </div>

@@ -106,11 +106,12 @@ export default function AboutPage() {
 
           <div className="redesign-tall-image motion-enter-scale motion-enter-delay-2 lg:col-span-2">
             <Image
-              src="/images/site/about-team.png"
+              src="/images/site/about-team.webp"
               alt="DEVYARA team atmosphere"
               className="motion-image object-cover"
               fill
               priority
+              sizes="(min-width: 1024px) 50vw, 100vw"
             />
             <div className="absolute inset-0 bg-linear-to-t from-[#060b18]/72 via-transparent to-[#060b18]/8" />
           </div>
@@ -123,10 +124,11 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-c-1235 gap-16 lg:grid-cols-2 lg:items-center">
           <div className="redesign-img-panel motion-enter-scale motion-enter-delay-2">
             <Image
-              src="/images/site/home-capabilities.png"
+              src="/images/site/home-capabilities.webp"
               alt="DEVYARA connected digital system visual"
               className="motion-image object-cover"
               fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
             />
             <div className="absolute inset-0 bg-linear-to-t from-[#060b18]/64 via-transparent to-[#060b18]/8" />
           </div>

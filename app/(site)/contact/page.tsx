@@ -10,10 +10,17 @@ const contactCards = [
   {
     title: "Email",
     description: "For general inquiries and project discussions.",
-    value: "hello@devyara.com",
-    href: "mailto:hello@devyara.com",
+    value: "devyarasolutions@gmail.com",
+    href: "mailto:devyarasolutions@gmail.com",
     icon: "mail",
     accent: "blue",
+  },
+  {
+    title: "Phone",
+    description: "Call or WhatsApp us for direct project conversations.",
+    value: "+92 304 1659109 / +92 304 2840055",
+    icon: "phone",
+    accent: "cyan",
   },
   {
     title: "Response Time",
@@ -77,6 +84,17 @@ const faqs = [
 const inputClass =
   "w-full rounded-[12px] border border-white/10 bg-[#060b18]/45 px-4 py-3.5 text-[15px] text-white outline-none transition duration-300 placeholder:text-white/38 focus:border-primary focus:bg-[#060b18]/70";
 
+const phoneNumbers = [
+  {
+    label: "+92 304 1659109",
+    href: "tel:+923041659109",
+  },
+  {
+    label: "+92 304 2840055",
+    href: "tel:+923042840055",
+  },
+];
+
 function ContactIcon({ name, accent }: { name: string; accent: string }) {
   const colorClass = accent === "cyan" ? "text-[#38bdf8]" : "text-primary";
 
@@ -115,6 +133,27 @@ function ContactIcon({ name, accent }: { name: string; accent: string }) {
         <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="2" />
         <path
           d="M3 12h18M12 3c2.25 2.45 3.38 5.45 3.38 9S14.25 18.55 12 21c-2.25-2.45-3.38-5.45-3.38-9S9.75 5.45 12 3Z"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+
+  if (name === "phone") {
+    return (
+      <svg
+        aria-hidden="true"
+        className={colorClass}
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+      >
+        <path
+          d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.28-.28.68-.37 1.04-.25 1.14.38 2.37.59 3.55.59.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.18.2 2.41.59 3.55.11.36.03.76-.26 1.04l-2.21 2.2Z"
           stroke="currentColor"
           strokeWidth="2"
           strokeLinecap="round"
@@ -196,9 +235,22 @@ export default function ContactPage() {
 
       <section className="site-section-pad px-4 md:px-8 2xl:px-0">
         <div className="mx-auto max-w-c-1235">
-          <div className="mb-20 grid gap-6 lg:grid-cols-3">
+          <div className="mb-20 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {contactCards.map((card) => {
-              const value = card.href ? (
+              const isPhoneCard = card.icon === "phone";
+              const value = isPhoneCard ? (
+                <div className="mx-auto flex max-w-[16rem] flex-col items-center gap-1.5 text-[15px] font-semibold text-[#38bdf8] sm:text-base">
+                  {phoneNumbers.map((phone) => (
+                    <a
+                      key={phone.href}
+                      href={phone.href}
+                      className="whitespace-nowrap transition hover:text-primary"
+                    >
+                      {phone.label}
+                    </a>
+                  ))}
+                </div>
+              ) : card.href ? (
                 <a
                   href={card.href}
                   className="font-medium text-primary transition hover:text-[#38bdf8]"
